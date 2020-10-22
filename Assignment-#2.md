@@ -3,7 +3,7 @@
 ## Abstract
 ### Throughout this wiki report, I will be showing what I found from my research on Multi-Threading Operating Systems
 ## Introduction: Multi-Threading
-###Common use
+### Common Use
 Multi-threading is a very common method used across many operating systems
 ### Definition
 In order to have multiple instructions instead of a singular one, you need to multi-thread. This allows multiple tasks to be completed.
